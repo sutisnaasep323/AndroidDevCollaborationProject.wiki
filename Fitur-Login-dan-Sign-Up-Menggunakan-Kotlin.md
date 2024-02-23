@@ -16,5 +16,3 @@ Fitur Login memungkinkan pengguna untuk masuk ke dalam sistem dengan memeriksa k
 1. Jalankan program dengan menjalankan file Kotlin.
 2. Ikuti langkah-langkah untuk Sign Up dan Login yang ditampilkan di output konsol.
 
-Selamat menggunakan program fitur login dan sign up dengan Kotlin! Jangan ragu untuk menjelajahi kode sumbernya dan melakukan eksperimen sendiri. Jika Anda memiliki pertanyaan atau perlu bantuan lebih lanjut, silakan sampaikan!
-
