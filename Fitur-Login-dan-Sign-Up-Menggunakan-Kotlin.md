@@ -1,4 +1,4 @@
-**Selamat datang** di Wiki Fitur Login dan Sign Up menggunakan bahasa Kotlin. Dokumentasi ini memberikan panduan langkah demi langkah tentang cara menggunakan dan memahami program sederhana yang dibuat dengan Kotlin untuk fitur login dan sign up. Jika Anda adalah seorang pengembang atau hanya ingin belajar lebih lanjut, ikuti petunjuk di bawah ini.
+**Selamat datang** di Wiki Fitur Login dan Sign Up menggunakan bahasa Kotlin. Dokumentasi ini memberikan panduan langkah demi langkah tentang cara menggunakan dan memahami program sederhana yang dibuat dengan Kotlin untuk fitur login dan sign up. 
 
 ### 1. Pendahuluan
 Program ini adalah implementasi sederhana dari fitur login dan sign up menggunakan bahasa Kotlin. Tujuannya adalah menyediakan contoh dasar bagaimana pengelolaan otentikasi dapat dilakukan dalam aplikasi Kotlin.
